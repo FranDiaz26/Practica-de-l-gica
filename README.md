@@ -22,8 +22,6 @@ El trabajo se resolvió con los contenidos vistos en clase:
 
 Según la consigna, todos los ejercicios se resuelven con variables y condicionales, y la salida se muestra con la técnica que prefiramos (en este caso `console.log`).
 
-> **Nota sobre el ejercicio 9:** para recorrer la frase letra por letra se usa un bucle `for` junto con `length` y `charAt`, ya que la consigna pide expresamente esas herramientas y no se puede revisar una frase de largo variable solo con condicionales.
-
 ## Estructura del proyecto
 
 ```
